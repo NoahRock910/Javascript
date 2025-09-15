@@ -1,0 +1,29 @@
+This assignment involves implementing a card game called HighLow.
+
+The rules for playing a HighLow game are as follows:
+The dealer (computer) will deal a card face up. The player must
+decide whether the next card to be dealt will be higher or
+lower in value to the face-up card. If the player guesses
+correctly, the player wins otherwise the player loses (the dealer
+wins). The next round then commences.
+This is repeated for 5 rounds. Best out of 5 is the winner.
+Matching cards of same colour (4 of Clubs and 4 of Spades, or Queen of Diamonds and
+Queen of Hearts ) is a draw and not counted.
+Matching cards of different colours (4 of Clubs and 4 of Diamonds, or Queen of Clubs and
+Queen of Hearts ) black cards wins.
+Black Aces are high while Red Aces are low.
+Use the images for cards as given on blackboard. It is NOT necessary to create a deck of
+cards. The game plan should be based on generating random numbers between 1 and 52.
+Show the current score to both players.
+As the game plays the cards for each previous round should be displayed by name (Jack of
+Diamonds ) in an appropriate format.
+Ace of Hearts Jack of Diamonds (with winning card indicated)
+At the end of the game ten cards should be listed.
+The purpose of this assignment is that the student demonstrates an understanding of
+JavaScript and how it is used with both HTML and CSS.
+The finished App should be both user-friendly and aesthetically pleasing.
+Ideally:
+• The user should have the option to play another game.
+• The user should have the option to quit or give up mid-game.
+• In any one game of 5 rounds, it should not be possible to draw the same card, it
+should behave as if the up-faced cards in any one round are then discarded.

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HighLow Card Game</title>
+    
+    <!-- Linking external CSS file-->
+    <link rel="stylesheet" href="HighLow.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HighLow Card Game</h1>
+
+        <!-- Section displaying game rules -->
+        <div id="rules">
+            <h2>Game Rules</h2>
+            <p>
+                The dealer will deal a card face up. <br>
+                The player must guess if the next card will be higher or lower. <br>
+                Correct guesses earn a point; incorrect guesses give the point to the dealer. <br>
+                Matching cards of the same color result in a draw. <br>
+                Matching cards of different colors: black cards win. <br>
+                Black Aces are high; Red Aces are low. <br>
+                The game lasts 5 rounds, and the best out of 5 wins. <br>
+            </p>
+        </div>
+
+        <!-- Game play area -->
+        <div class="game-area">
+            <div id="card-display" style="display: flex; justify-content: center; align-items: center;">
+                <!-- Displays the current card -->
+                <img id="current-card" src="" alt="Current Card">
+                <!-- Displays the blank card -->
+                <img id="blank-card" src="cardsCool/blank.jpg" alt="Blank Card" style="display: block;">
+            </div>
+
+            <p id="current-card-value">Current Card: </p>
+
+            <!-- Game prompt message -->
+            <p id="game-message">Will the next card be Higher or Lower?</p>
+
+            <!-- Buttons for user input -->
+            <div class="buttons">
+                <button id="higher-btn">Higher</button>
+                <button id="lower-btn">Lower</button>
+                <button id="restart-btn">Restart Game</button>
+            </div>
+
+            <!-- Displays current round and score -->
+            <p>Round: <span id="round">1</span> / 5</p>
+            <p>Player Score: <span id="player-score">0</span> | Dealer Score: <span id="dealer-score">0</span></p>
+
+            <!-- Quit button to exit the game -->
+            <button id="quit-btn">Quit Game</button>
+        </div>
+
+        <!-- Section for displaying game history -->
+        <div id="history">
+            <h2>Game History</h2>
+            <p id="history-list"></p>
+        </div>
+
+        <!-- Audio that plays on either win or loss -->
+        <audio id="win" src="DORIME.mp3"></audio>
+        <audio id="lose" src="You Lose  Good Day Sir.mp3"></audio>
+    </div>
+
+    <!-- Linking external JavaScript -->
+    <script src="HighLowJS.js"></script>
+</body>
+</html>

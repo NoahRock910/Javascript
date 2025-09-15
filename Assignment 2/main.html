@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivia Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>Trivia Game</h1>
+
+    <!-- Time Input Field -->
+    <div class="timeDiv" id="timeDiv">
+      <label for="custom-time">Set Time (seconds): </label>
+      <input type="number" id="custom-time" value="60" min="10" max="300">
+      <button onclick="startGameWithCustomTime()">Start Game</button>
+    </div>
+    <!-- Display Random Money Amount -->
+    <div id="random-amount" style="font-size: 28px; margin-bottom: 20px;"></div>
+
+    <!-- Player 1's Timer and Score -->
+    <div class="timer">
+      <span>Player 1 Time: <span id="player1-time">60</span> seconds</span>
+    </div>
+    <div class="score">
+      <span>Player 1 Score: <span id="player1-score-display">0</span></span>
+    </div>
+
+    <!-- Player 2's Timer and Score -->
+    <div class="timer">
+      <span>Player 2 Time: <span id="player2-time">60</span> seconds</span>
+    </div>
+    <div class="score">
+      <span>Player 2 Score: <span id="player2-score-display">0</span></span>
+    </div>
+
+    <!-- Question Display -->
+    <div class="question" id="question-text"></div>
+
+    <!-- Answer Options -->
+    <button class="answer-btn" id="answer1"></button>
+    <button class="answer-btn" id="answer2"></button>
+    <button class="answer-btn" id="answer3"></button>
+    <button class="answer-btn" id="answer4"></button>
+
+    <!-- End Game Message -->
+    <div id="end-game-message"></div>
+
+    <!-- Play Again Button -->
+    <button id="play-again-button" onclick="playAgain()" style="display: none;">Play Again</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
